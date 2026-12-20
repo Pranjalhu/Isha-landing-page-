@@ -5,6 +5,7 @@ import { safeUrl, safeColor } from '@/lib/safe';
 import type { Btn, Settings } from '@/lib/types';
 import { Icon } from '@/components/Icon';
 import { Photo } from '@/components/Photo';
+import { IshaLogo } from '@/components/IshaLogo';
 
 // Static page, rebuilt instantly whenever the admin saves (revalidatePath('/'))
 export const dynamic = 'force-static';
@@ -47,7 +48,7 @@ function Buttons({ list, still }: { list: Btn[]; still?: boolean }) {
 function Avatar({ s }: { s: Settings }) {
   return (
     <div className="av">
-      <div className="av-in">{s.brand.logo ? <Photo src={s.brand.logo} alt={s.brand.name} sizes="72px" w={240} priority /> : <Icon name="fas fa-camera" />}</div>
+      <div className="av-in">{s.brand.logo ? <Photo src={s.brand.logo} alt={s.brand.name} sizes="72px" w={240} priority /> : <IshaLogo className="logo-svg" />}</div>
     </div>
   );
 }

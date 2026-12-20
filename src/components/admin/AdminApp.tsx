@@ -115,7 +115,7 @@ export default function AdminApp() {
               <Text label="Studio ka naam" value={s.brand.name} onChange={(v) => up((d) => { d.brand.name = v; })} />
               <Text label="Naam ke neeche ki line (bio)" value={s.brand.tagline} onChange={(v) => up((d) => { d.brand.tagline = v; })} />
               <Toggle label="Naam ke saath blue tick dikhao" value={s.brand.verified} onChange={(v) => up((d) => { d.brand.verified = v; })} />
-              <ImageField label="Profile photo / logo (gol — khali chhodo to camera icon)" value={s.brand.logo} max={600} onChange={(v) => up((d) => { d.brand.logo = v; })} {...img} />
+              <ImageField label="Profile photo / logo (gol — khali chhodo to Isha ka camera+dil logo)" value={s.brand.logo} max={600} onChange={(v) => up((d) => { d.brand.logo = v; })} {...img} />
             </Card>
             <Card title="3 number wale box">
               <Hint>Jaise: 5K+ / Happy clients, 4.9★ / Rating, ₹99 / Albums from. Max 3.</Hint>
